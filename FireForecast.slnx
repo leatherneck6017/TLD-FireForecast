@@ -6,6 +6,7 @@
   <Folder Name="/Solution Items/imgs/">
     <File Path="imgs/FireForecast-thumbnail-4k.png" />
     <File Path="imgs/FireForecast-thumbnail.png" />
+    <File Path="imgs/FireForecastInGame.jpg" />
   </Folder>
   <Project Path="src/FireForecast/FireForecast.csproj" />
 </Solution>

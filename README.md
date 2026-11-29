@@ -2,6 +2,8 @@
 
 Vanilla's Add Fuel panel already shows how long a fire has left and how hot it is. It doesn't show what the highlighted piece of fuel will add. Fire Forecast does: a label under the stats box, centered under the fire icon, like `ADDS +1H 30M, +6°C`. Units follow the game's °C/°F and duration formatting.
 
+![ADDS label under the stove's stats box with CEDAR FIREWOOD highlighted](imgs/FireForecastInGame.jpg)
+
 If a piece is too big for the fire's remaining room, you'll see `WON'T FIT` instead (or `TOO SOON FOR COAL` / `TOO WINDY` when those apply). A piece that won't fit is refused outright — vanilla doesn't add part of it.
 
 Vanilla fire mechanics only. If [FireOverhaul](https://github.com/Fuar11/FireOverhaul) is installed, the label is hidden — that mod replaces fuel adding entirely.
