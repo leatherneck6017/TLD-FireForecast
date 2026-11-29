@@ -10,8 +10,9 @@ namespace FireForecast
 
         public override void OnInitializeMelon()
         {
-            var category = MelonPreferences.CreateCategory("Fire Forecast");
+            var category = MelonPreferences.CreateCategory("FireForecast", "Fire Forecast");
             s_debug = category.CreateEntry("DebugLog", false, "Write extra diagnostics to the MelonLoader log");
+            category.SaveToFile(false);
         }
 
         public override void OnLateInitializeMelon()

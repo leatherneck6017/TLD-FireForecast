@@ -39,7 +39,7 @@ If you previously installed the FuelPreview probe, remove `Mods\FuelPreview\` so
 
 ## Settings
 
-Run the game once, then open `UserData/MelonPreferences.cfg` and look for `[Fire Forecast]`:
+Run the game once, then open `UserData/MelonPreferences.cfg` and look for `[FireForecast]`:
 
 - `DebugLog` (default `false`): writes extra diagnostics to the MelonLoader log. Turn it on if the add time looks wrong, and include `MelonLoader/Latest.log` when you report it.
 
