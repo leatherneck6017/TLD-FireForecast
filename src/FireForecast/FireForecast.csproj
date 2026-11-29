@@ -30,11 +30,6 @@
 		<Reference Include="$(TLDPath)\MelonLoader\Il2CppAssemblies\*.dll">
 			<Private>false</Private>
 		</Reference>
-		<!--ModSettings (Mods\ModSettings.dll) provides the in-game Mod Settings page.-->
-		<Reference Include="ModSettings">
-			<HintPath>$(TLDPath)\Mods\ModSettings.dll</HintPath>
-			<Private>false</Private>
-		</Reference>
 	</ItemGroup>
 
 	<ItemGroup>
