@@ -1,5 +1,8 @@
 # Fire Forecast
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-FireForecast/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-FireForecast/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-FireForecast/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-FireForecast/releases/latest)
+
 Vanilla's ADD FUEL panel already shows how long a fire has left and how hot it is. It doesn't show what the highlighted piece of fuel will add. Fire Forecast does: a label under the stats box, like `ADDS +1H 30M, +6°C`. Units follow the game's °C/°F and duration formatting.
 
 ![ADDS label under the stove's stats box with CEDAR FIREWOOD highlighted](imgs/FireForecastInGame.jpg)
