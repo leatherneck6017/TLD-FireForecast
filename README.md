@@ -5,6 +5,8 @@
 
 Vanilla's ADD FUEL panel already shows how long a fire has left and how hot it is. It doesn't show what the highlighted piece of fuel will add. Fire Forecast does: a label under the stats box, like `ADDS +1H 30M, +6°C`. Units follow the game's °C/°F and duration formatting.
 
+Check out [Lithar's showcase video](https://www.youtube.com/watch?v=JqZ16jLmH78) to see it in action.
+
 ![ADDS label under the stove's stats box with CEDAR FIREWOOD highlighted](imgs/FireForecastInGame.jpg)
 
 If a piece is too big for the fire's remaining room, you'll see `WON'T FIT` instead. Coal that's too early shows `TOO SOON FOR COAL` with the minutes left, like `TOO SOON FOR COAL (12M)`, and `TOO WINDY` when the fire would blow out. A piece that won't fit is refused outright. Vanilla doesn't add part of it.
